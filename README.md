@@ -17,13 +17,15 @@ I'm interested in software development, problem solving and understanding how sy
 
 Some of the projects I've worked on:
 
-- [Libft](#)
-- [ft_printf](#)
+- [Libft](https://github.com/nayaraogioni/Libft)
+- [ft_printf]([#](https://github.com/nayaraogioni/ft_printf))
 - [Born2beroot](#)
-- [philosophers](#)
-- [Cub3D](#)
-- [NetPractice](#)
+- [philosophers](https://github.com/nayaraogioni/Philosophers)
+- [so_long](https://github.com/nayaraogioni/so_long)
+- [Webserv](#)
 - [Minishell](#)
+
+
 
 ## 🌱 Currently Learning
 
